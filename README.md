@@ -1,1 +1,26 @@
-# My-project
+# AI Evaluation & Data Quality Portfolio
+
+**Status: portfolio in development.** This repository is a structured collection of independent practice projects in AI evaluation, data annotation and quality assurance. It is not a record of employment, confidential client work, or platform certification.
+
+## Portfolio projects
+
+| Project | Skills demonstrated by the completed deliverable | Status |
+|---|---|---|
+| [01 — LLM response evaluation](01-llm-evaluation/README.md) | Grounding, rubric-based scoring, error analysis, pairwise ranking | Ready for first attempt |
+| 02 — Image annotation | Bounding boxes, labeling consistency, QA review (CVAT) | Planned |
+| 03 — Video evaluation | Frame-by-frame review, tracking, first-error identification | Planned |
+| 04 — Audio transcription and diarization | Timestamps, speaker labels, transcript QA (Audacity) | Planned |
+| 05 — Root cause analysis | Defect classification, evidence, corrective actions | Planned |
+| 06 — AI safety evaluation | Risk identification, context-sensitive judgments, safe alternatives | Planned |
+| 07 — Inventory and reconciliation | Data entry, stock checks, variance investigation | Planned |
+| 08 — Administrative operations | Task prioritization, appointment tracking, workflow QA | Planned |
+
+## Evidence standard
+
+A project is marked **completed** only after an actual attempt exists and its artifacts and quality checks have been reviewed. Each submission should describe the dataset source, method, original findings, corrections, limitations and any assistance received. Synthetic datasets and exercises are labeled as practice. Never upload client or assessment material, personal data or anything restricted by an employer or platform.
+
+The initial scaffold and exercises were prepared with AI assistance. The evaluator's own original submissions, revisions and checks will be clearly distinguished from the scaffold. No completed project or results are claimed yet.
+
+## Start here
+
+[Read the first practice exercise](01-llm-evaluation/README.md), then complete the [submission template](01-llm-evaluation/submission-template.md). Do not treat the blank template as proof of work.
