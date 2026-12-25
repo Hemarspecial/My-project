@@ -6,7 +6,7 @@
 
 | Project | Skills demonstrated by the completed deliverable | Status |
 |---|---|---|
-| [01 — LLM response evaluation](01-llm-evaluation/README.md) | Grounding, rubric-based scoring, error analysis, pairwise ranking | Ready for first attempt |
+| [01 — LLM response evaluation](01-llm-evaluation/README.md) | Grounding, rubric-based scoring, error analysis, pairwise ranking | [Completed (AI-assisted review)](01-llm-evaluation/evaluation-report.md) |
 | 02 — Image annotation | Bounding boxes, labeling consistency, QA review (CVAT) | Planned |
 | 03 — Video evaluation | Frame-by-frame review, tracking, first-error identification | Planned |
 | 04 — Audio transcription and diarization | Timestamps, speaker labels, transcript QA (Audacity) | Planned |
@@ -19,8 +19,8 @@
 
 A project is marked **completed** only after an actual attempt exists and its artifacts and quality checks have been reviewed. Each submission should describe the dataset source, method, original findings, corrections, limitations and any assistance received. Synthetic datasets and exercises are labeled as practice. Never upload client or assessment material, personal data or anything restricted by an employer or platform.
 
-The initial scaffold and exercises were prepared with AI assistance. The evaluator's own original submissions, revisions and checks will be clearly distinguished from the scaffold. No completed project or results are claimed yet.
+The initial scaffold and exercises were prepared with AI assistance. The evaluator's own original submissions, revisions and checks will be clearly distinguished from the scaffold. Project 01 is complete: the report contains the original evaluation and clearly labeled AI-assisted review; projects 02–08 remain planned.
 
 ## Start here
 
-[Read the first practice exercise](01-llm-evaluation/README.md), then complete the [submission template](01-llm-evaluation/submission-template.md). Do not treat the blank template as proof of work.
+[View the completed LLM evaluation report](01-llm-evaluation/evaluation-report.md), including original scores and reviewed findings. The [practice exercise](01-llm-evaluation/README.md) and [blank submission template](01-llm-evaluation/submission-template.md) remain available for reference.
