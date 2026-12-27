@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="01_fully_visible.jpg" width="1080" height="1440">
+    <box label="Bottle" source="manual" occluded="0" xtl="66.50" ytl="318.00" xbr="296.20" ybr="708.80" z_order="0" />
+    <box label="Cup" source="manual" occluded="0" xtl="391.68" ytl="452.21" xbr="600.48" ybr="762.50" z_order="0" />
+    <box label="Book" source="manual" occluded="0" xtl="678.00" ytl="449.20" xbr="991.26" ybr="840.00" z_order="0" />
+  </image>
+  <image id="1" name="02_repeated_objects.jpg" width="1080" height="1440">
+    <box label="Bottle" source="manual" occluded="0" xtl="135.10" ytl="419.40" xbr="335.00" ybr="780.40" z_order="0" />
+    <box label="Bottle" source="manual" occluded="0" xtl="340.95" ytl="440.28" xbr="499.00" ybr="795.30" z_order="0" />
+    <box label="Cup" source="manual" occluded="0" xtl="511.00" ytl="553.70" xbr="740.70" ybr="843.00" z_order="0" />
+    <box label="Book" source="manual" occluded="0" xtl="719.80" ytl="535.70" xbr="1030.04" ybr="902.70" z_order="0" />
+  </image>
+  <image id="2" name="03_occlusion.jpg" width="1080" height="1440">
+    <box label="Book" source="manual" occluded="0" xtl="657.20" ytl="383.60" xbr="993.50" ybr="759.50" z_order="0" />
+    <box label="Cup" source="manual" occluded="0" xtl="436.40" ytl="404.49" xbr="645.20" ybr="708.76" z_order="0" />
+    <box label="Bottle" source="manual" occluded="0" xtl="147.00" ytl="255.33" xbr="355.86" ybr="655.06" z_order="0" />
+    <box label="Bottle" source="manual" occluded="1" xtl="465.84" ytl="111.90" xbr="604.20" ybr="395.34" z_order="0" />
+  </image>
+  <image id="3" name="04_cropped.jpg" width="1080" height="1440">
+    <box label="Bottle" source="manual" occluded="0" xtl="52.20" ytl="249.88" xbr="309.18" ybr="712.38" z_order="0" />
+    <box label="Cup" source="manual" occluded="0" xtl="413.62" ytl="406.53" xbr="641.50" ybr="760.90" z_order="0" />
+    <box label="Book" source="manual" occluded="0" xtl="715.70" ytl="410.26" xbr="1080.00" ybr="828.01" z_order="0" />
+  </image>
+  <image id="4" name="05_negative.jpg" width="1080" height="1440" />
+</annotations>
