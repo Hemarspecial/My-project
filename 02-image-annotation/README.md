@@ -49,4 +49,11 @@ Official CVAT references: [Tasks](https://docs.cvat.ai/docs/workspace/tasks-page
 
 ## Status
 
-Exercise prepared. No images, annotations, audit scores or completed work are claimed yet.
+**Completed (manual annotation and AI-assisted quality review).** Five original practice photographs, 14 labeled instances across three classes, and four verified boundary corrections. Original photographs and complete CVAT exports are private.
+
+- [Image annotation and quality assessment report](image-annotation-report.md)
+- [Initial annotation XML (sanitized)](annotations_v1_sanitized.xml)
+- [Corrected annotation XML (sanitized)](annotations_v2_sanitized.xml)
+- [Before/after coordinate comparison](annotation_comparison.csv)
+
+The XML files are evidence extracts with account and task metadata removed. No independent human review or gold-standard evaluation is claimed.
