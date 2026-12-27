@@ -40,7 +40,7 @@ The revised boundaries were checked against the source photos with AI-assisted v
 
 - The sanitized V1 and V2 XML extracts preserve image names, dimensions, classes, source, occlusion flags, bounding-box coordinates and z-order. They omit task/owner metadata; they are evidence extracts, not guaranteed standalone CVAT imports.
 - The comparison CSV records matched boxes and their before/after coordinate values.
-- Original photographs and full exports are retained privately. They are not published because the images include incidental text, brands and personal details.
+- The five original photographs are published with their original CVAT filenames and dimensions, without EXIF metadata. The images contain incidental product and book text; the full raw CVAT exports remain private. [View the source photographs](images/).
 - This is a small, self-created practice dataset. There was no independent human reviewer, external gold standard, measured IoU, model evaluation, precision/recall calculation or client quality score. AI assisted with feedback, comparison and report preparation; I performed the manual labeling and corrections.
 
 ## Skills demonstrated
